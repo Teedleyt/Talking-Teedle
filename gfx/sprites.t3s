@@ -1,0 +1,9 @@
+--atlas -f rgba8888 -z auto
+background-top.png
+background-bottom.png
+phone.png
+phone-call.png
+mic-on.png
+mic-off.png
+teedle-idle.png
+teedle-listen.png
